@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>אמת או חובה</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <header>
+            <h1>אמת או חובה</h1>
+            <p>האם אתם אמיצים מספיק?</p>
+        </header>
+
+        <main>
+            <div class="card-container">
+                <div id="result-card" class="result-card hidden">
+                    <div class="card-content">
+                        <h2 id="result-type"></h2>
+                        <p id="result-text"></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="truth-btn" class="btn truth">אמת</button>
+                <button id="dare-btn" class="btn dare">חובה</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>נוצר בכיף 🎉</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
